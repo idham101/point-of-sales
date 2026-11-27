@@ -10,4 +10,5 @@ export default defineConfig({
         }),
         react(),
     ],
+    build: { sourcemap: false, rollupOptions: { maxParallelFileOps: 2 } }
 });
