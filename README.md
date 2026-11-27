@@ -192,3 +192,5 @@ Pastikan `php artisan test` lulus sebelum PR.
 ## Lisensi
 
 GNU Affero General Public License v3.0 (AGPL-3.0)
+
+manual trigger 1
